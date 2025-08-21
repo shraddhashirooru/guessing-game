@@ -6,7 +6,7 @@ The game gives hints if your guess is too high, too low, or very close to the ac
 ## Features:
 
 - Random difficulty levels with different number ranges:
-- 1 - 10, 1 - 30, 1 - 50, 1 - 100, 1 - 100
+  1 - 10, 1 - 30, 1 - 50, 1 - 100
 - Hints when your guess is very close
 - Option to play again without restarting the program
 - Input validation to handle non-numeric inputs
@@ -55,5 +55,6 @@ Thanks for playing! Have a nice day. Bye👋.
 ## Tech stack
 Python 3.x
    
+
 
 
